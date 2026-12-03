@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOL LAYANG RUSH — night racing on the Jakarta toll road</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05070f; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: system-ui, sans-serif;
+    color: #aeb8cc;
+  }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #070b1d;
+    box-shadow: 0 12px 60px rgba(0, 0, 0, 0.6);
+  }
+  p { margin: 0; font-size: 14px; letter-spacing: 0.04em; }
+  b { color: #ffd23f; font-weight: 700; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p><b>↑</b> gas &nbsp;<b>↓</b> rem &nbsp;<b>←→</b> setir &nbsp;<b>Spasi</b> nitro &nbsp;<b>Enter</b> balap lagi — 3 lap di tol layang, jangan nabrak.</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
