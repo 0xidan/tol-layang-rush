@@ -1,5 +1,10 @@
 # TOL LAYANG RUSH
 
+![make.fun bounty](https://make.fun/badge/best-racing-game-20261202-2000.svg)
+![rank](https://make.fun/badge/best-racing-game-20261202-2000/0xidan/tol-layang-rush/rank.svg)
+![reward](https://make.fun/badge/best-racing-game-20261202-2000/0xidan/tol-layang-rush/reward.svg)
+
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-best--racing--game-gold)](https://make.fun/bounty/best-racing-game-20261202-2000)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Node 22](https://img.shields.io/badge/node-22.x-brightgreen)](https://nodejs.org)
